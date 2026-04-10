@@ -95,13 +95,6 @@ public class GameScreen implements Screen {
             jumpFrames[i] = tmp[1][i];
         }
 
-        // Fila 2: (podría ser otra animación, como caer o atacar)
-        // Si quieres usarla, descomenta:
-        // TextureRegion[] otherFrames = new TextureRegion[6];
-        // for (int i = 0; i < 6; i++) {
-        //     otherFrames[i] = tmp[2][i];
-        // }
-
         // Crear animaciones
         float WALK_FRAME_DURATION = 0.05f;   // 20 FPS para caminar
         float JUMP_FRAME_DURATION = 0.04f;   // 25 FPS para saltar
